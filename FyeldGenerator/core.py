@@ -54,9 +54,9 @@ def generate_field(
     """
 
     if not callable(statistic):
-        raise Exception("`statistic` should be callable")
+        raise TypeError("`statistic` should be callable")
     if not callable(power_spectrum):
-        raise Exception("`power_spectrum` should be callable")
+        raise TypeError("`power_spectrum` should be callable")
 
     try:
         fftfreq = fft.fftfreq
