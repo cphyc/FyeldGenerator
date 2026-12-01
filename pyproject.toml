@@ -1,6 +1,7 @@
-[tool.isort]
-profile = "black"
-combine_as_imports = true
-skip =  []
-known_first_party = ["FyeldGenerator"]
-sections = ["FUTURE", "STDLIB", "THIRDPARTY", "FIRSTPARTY", "LOCALFOLDER"]
+[tool.ruff.lint.isort]
+combine-as-imports = true
+
+[tool.ruff.lint]
+ignore = [
+    "N999",  # Invalid module name
+]
